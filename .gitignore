@@ -1,0 +1,12 @@
+# Archivos y carpetas a ignorar por Git
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env.*
+.idea/
+.vscode/
+node_modules/
